@@ -14,7 +14,7 @@
 ## 📸 截图
 
 ![主界面](Images/主界面.jpg)
-![打开文件夹](Images/打开文件夹.jpg)
+![打开文件夹](Images/文件夹.jpg)
 
 ## 🛠️ 系统要求
 
@@ -44,7 +44,7 @@ open StarIsland.xcodeproj
 
 如果你不想自己编译，可以在 GitHub Releases 页面下载预编译版本：
 
-[下载最新版本](https://github.com/yourusername/StarIsland/releases)
+[下载最新版本](https://github.com/LoomisKoo/StarIsland/raw/main/Builds/StarIsland-macos.zip)
 
 ## 🚀 使用说明
 
@@ -133,8 +133,8 @@ StarIsland/
 
 ## 📮 联系方式
 
-- Issues: [GitHub Issues](https://github.com/yourusername/StarIsland/issues)
-- Email: [your-email@example.com]
+- Issues: [GitHub Issues](https://github.com/LoomisKoo/StarIsland/issues)
+- Email: [tincom@qq.com]
 
 ---
 
