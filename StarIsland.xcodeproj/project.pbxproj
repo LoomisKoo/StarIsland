@@ -1,0 +1,564 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		50165C5D2ED70B78000AAAB8 /* LaunchpadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50165C5C2ED70B78000AAAB8 /* LaunchpadView.swift */; };
+		501CAD592ED01E3B00D213C2 /* FrequentlyUsedAppsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 501CAD582ED01E3B00D213C2 /* FrequentlyUsedAppsView.swift */; };
+		501CAD5B2ED01E4A00D213C2 /* FrequentlyUsedAppsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 501CAD5A2ED01E4A00D213C2 /* FrequentlyUsedAppsViewModel.swift */; };
+		501CAD5D2ED01E5A00D213C2 /* AppUsageStats.swift in Sources */ = {isa = PBXBuildFile; fileRef = 501CAD5C2ED01E5A00D213C2 /* AppUsageStats.swift */; };
+		501CAD5F2ED01E6700D213C2 /* AppUsageTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 501CAD5E2ED01E6700D213C2 /* AppUsageTracker.swift */; };
+		501CAD632ED03CFD00D213C2 /* AppIconButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 501CAD622ED03CFD00D213C2 /* AppIconButtonStyle.swift */; };
+		50481BEB2EC56B36006CB113 /* GridLocationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50481BEA2EC56B36006CB113 /* GridLocationManager.swift */; };
+		50481BEF2EC578F9006CB113 /* GridDebugView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50481BEE2EC578F9006CB113 /* GridDebugView.swift */; };
+		5055520E2ED6F813001689EF /* SearchBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5055520D2ED6F813001689EF /* SearchBar.swift */; };
+		505552102ED6FA89001689EF /* TabButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5055520F2ED6FA89001689EF /* TabButton.swift */; };
+		505552122ED6FAC1001689EF /* TabSelector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 505552112ED6FAC1001689EF /* TabSelector.swift */; };
+		505552162ED701A7001689EF /* 主界面.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 505552152ED701A7001689EF /* 主界面.jpg */; };
+		505552172ED701A7001689EF /* 打开文件夹.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 505552142ED701A7001689EF /* 打开文件夹.jpg */; };
+		505B66572ECB351A0031133B /* FolderGridContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 505B66562ECB351A0031133B /* FolderGridContent.swift */; };
+		505B665B2ECC1E900031133B /* DraggingEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 505B665A2ECC1E900031133B /* DraggingEngine.swift */; };
+		505B665D2ECC619F0031133B /* PagesInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 505B665C2ECC619F0031133B /* PagesInfo.swift */; };
+		505B665F2ECC794E0031133B /* IndicatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 505B665E2ECC794E0031133B /* IndicatorView.swift */; };
+		50843DB02ED6A20B00FBA940 /* Logger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50843DAE2ED6A20B00FBA940 /* Logger.swift */; };
+		50843DB12ED6A20B00FBA940 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50843DAD2ED6A20B00FBA940 /* Constants.swift */; };
+		50866EE32EB861BD002E00B5 /* StarIslandApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50866ECF2EB861BD002E00B5 /* StarIslandApp.swift */; };
+		50866EFE2EB87D78002E00B5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 50866EFA2EB87D78002E00B5 /* Assets.xcassets */; };
+		50866F002EB87D78002E00B5 /* AppInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50866EE62EB87D78002E00B5 /* AppInfo.swift */; };
+		50866F012EB87D78002E00B5 /* AppScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50866EE82EB87D78002E00B5 /* AppScanner.swift */; };
+		50866F022EB87D78002E00B5 /* IconCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50866EE92EB87D78002E00B5 /* IconCache.swift */; };
+		50866F032EB87D78002E00B5 /* LaunchpadViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50866EEB2EB87D78002E00B5 /* LaunchpadViewModel.swift */; };
+		50866F042EB87D78002E00B5 /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50866EED2EB87D78002E00B5 /* AboutView.swift */; };
+		50866F0A2EB87D78002E00B5 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50866EF32EB87D78002E00B5 /* ContentView.swift */; };
+		50866F0F2EB87D78002E00B5 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50866EF92EB87D78002E00B5 /* AppDelegate.swift */; };
+		50866F102EB87D78002E00B5 /* LauncherHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50866EFB2EB87D78002E00B5 /* LauncherHomeView.swift */; };
+		50866F142EB8ECE8002E00B5 /* AppView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50866F132EB8ECE8002E00B5 /* AppView.swift */; };
+		50ADCF1C2EC7191700865A6C /* IconStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50ADCF1B2EC7191700865A6C /* IconStatus.swift */; };
+		50ADCF202EC719D400865A6C /* AppGridContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50ADCF1F2EC719D400865A6C /* AppGridContent.swift */; };
+		50ADCF222EC719EA00865A6C /* AppPageContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50ADCF212EC719EA00865A6C /* AppPageContentView.swift */; };
+		50C9105C2EC8B027007CADEB /* AppFolderThumbnailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50C9105B2EC8B027007CADEB /* AppFolderThumbnailView.swift */; };
+		50C9105E2EC94ECD007CADEB /* ItemBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50C9105D2EC94ECD007CADEB /* ItemBackground.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		50165C5C2ED70B78000AAAB8 /* LaunchpadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchpadView.swift; sourceTree = "<group>"; };
+		501CAD582ED01E3B00D213C2 /* FrequentlyUsedAppsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrequentlyUsedAppsView.swift; sourceTree = "<group>"; };
+		501CAD5A2ED01E4A00D213C2 /* FrequentlyUsedAppsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrequentlyUsedAppsViewModel.swift; sourceTree = "<group>"; };
+		501CAD5C2ED01E5A00D213C2 /* AppUsageStats.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppUsageStats.swift; sourceTree = "<group>"; };
+		501CAD5E2ED01E6700D213C2 /* AppUsageTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppUsageTracker.swift; sourceTree = "<group>"; };
+		501CAD622ED03CFD00D213C2 /* AppIconButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppIconButtonStyle.swift; sourceTree = "<group>"; };
+		50481BEA2EC56B36006CB113 /* GridLocationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GridLocationManager.swift; sourceTree = "<group>"; };
+		50481BEE2EC578F9006CB113 /* GridDebugView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GridDebugView.swift; sourceTree = "<group>"; };
+		5055520D2ED6F813001689EF /* SearchBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchBar.swift; sourceTree = "<group>"; };
+		5055520F2ED6FA89001689EF /* TabButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabButton.swift; sourceTree = "<group>"; };
+		505552112ED6FAC1001689EF /* TabSelector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabSelector.swift; sourceTree = "<group>"; };
+		505552142ED701A7001689EF /* 打开文件夹.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "打开文件夹.jpg"; sourceTree = "<group>"; };
+		505552152ED701A7001689EF /* 主界面.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "主界面.jpg"; sourceTree = "<group>"; };
+		505B66562ECB351A0031133B /* FolderGridContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FolderGridContent.swift; sourceTree = "<group>"; };
+		505B665A2ECC1E900031133B /* DraggingEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DraggingEngine.swift; sourceTree = "<group>"; };
+		505B665C2ECC619F0031133B /* PagesInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PagesInfo.swift; sourceTree = "<group>"; };
+		505B665E2ECC794E0031133B /* IndicatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IndicatorView.swift; sourceTree = "<group>"; };
+		50843DAD2ED6A20B00FBA940 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		50843DAE2ED6A20B00FBA940 /* Logger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Logger.swift; sourceTree = "<group>"; };
+		50843DB22ED6A91A00FBA940 /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		50843DB32ED6A91A00FBA940 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		50866ECF2EB861BD002E00B5 /* StarIslandApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarIslandApp.swift; sourceTree = "<group>"; };
+		50866EE62EB87D78002E00B5 /* AppInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppInfo.swift; sourceTree = "<group>"; };
+		50866EE82EB87D78002E00B5 /* AppScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppScanner.swift; sourceTree = "<group>"; };
+		50866EE92EB87D78002E00B5 /* IconCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IconCache.swift; sourceTree = "<group>"; };
+		50866EEB2EB87D78002E00B5 /* LaunchpadViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchpadViewModel.swift; sourceTree = "<group>"; };
+		50866EED2EB87D78002E00B5 /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
+		50866EF32EB87D78002E00B5 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		50866EF92EB87D78002E00B5 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		50866EFA2EB87D78002E00B5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		50866EFB2EB87D78002E00B5 /* LauncherHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LauncherHomeView.swift; sourceTree = "<group>"; };
+		50866EFC2EB87D78002E00B5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		50866F132EB8ECE8002E00B5 /* AppView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppView.swift; sourceTree = "<group>"; };
+		50ADCF1B2EC7191700865A6C /* IconStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IconStatus.swift; sourceTree = "<group>"; };
+		50ADCF1F2EC719D400865A6C /* AppGridContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppGridContent.swift; sourceTree = "<group>"; };
+		50ADCF212EC719EA00865A6C /* AppPageContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPageContentView.swift; sourceTree = "<group>"; };
+		50C73F2E2EAF0E1C0039A216 /* 星星岛.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "星星岛.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		50C9105B2EC8B027007CADEB /* AppFolderThumbnailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppFolderThumbnailView.swift; sourceTree = "<group>"; };
+		50C9105D2EC94ECD007CADEB /* ItemBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemBackground.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		50C73F2B2EAF0E1C0039A216 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		505552132ED6FF2E001689EF /* Images */ = {
+			isa = PBXGroup;
+			children = (
+				505552142ED701A7001689EF /* 打开文件夹.jpg */,
+				505552152ED701A7001689EF /* 主界面.jpg */,
+			);
+			path = Images;
+			sourceTree = "<group>";
+		};
+		50843DAF2ED6A20B00FBA940 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				50843DAD2ED6A20B00FBA940 /* Constants.swift */,
+				50843DAE2ED6A20B00FBA940 /* Logger.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		50866EE72EB87D78002E00B5 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				501CAD5C2ED01E5A00D213C2 /* AppUsageStats.swift */,
+				505B665C2ECC619F0031133B /* PagesInfo.swift */,
+				50ADCF1B2EC7191700865A6C /* IconStatus.swift */,
+				50866EE62EB87D78002E00B5 /* AppInfo.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		50866EEA2EB87D78002E00B5 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				501CAD5E2ED01E6700D213C2 /* AppUsageTracker.swift */,
+				50866EE82EB87D78002E00B5 /* AppScanner.swift */,
+				50866EE92EB87D78002E00B5 /* IconCache.swift */,
+				50481BEA2EC56B36006CB113 /* GridLocationManager.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		50866EEC2EB87D78002E00B5 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				501CAD5A2ED01E4A00D213C2 /* FrequentlyUsedAppsViewModel.swift */,
+				50866EEB2EB87D78002E00B5 /* LaunchpadViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		50866EF82EB87D78002E00B5 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				50165C5C2ED70B78000AAAB8 /* LaunchpadView.swift */,
+				505552112ED6FAC1001689EF /* TabSelector.swift */,
+				5055520F2ED6FA89001689EF /* TabButton.swift */,
+				5055520D2ED6F813001689EF /* SearchBar.swift */,
+				501CAD622ED03CFD00D213C2 /* AppIconButtonStyle.swift */,
+				501CAD582ED01E3B00D213C2 /* FrequentlyUsedAppsView.swift */,
+				505B665E2ECC794E0031133B /* IndicatorView.swift */,
+				50D6568C2ECAB56D00D2691C /* App */,
+				50C9105F2ECAB4BB007CADEB /* Folder */,
+				50C9105D2EC94ECD007CADEB /* ItemBackground.swift */,
+				50481BEE2EC578F9006CB113 /* GridDebugView.swift */,
+				50866EED2EB87D78002E00B5 /* AboutView.swift */,
+				50866EF32EB87D78002E00B5 /* ContentView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		50866EFD2EB87D78002E00B5 /* StarIsland */ = {
+			isa = PBXGroup;
+			children = (
+				50843DAF2ED6A20B00FBA940 /* Utilities */,
+				50866ECF2EB861BD002E00B5 /* StarIslandApp.swift */,
+				50866EE72EB87D78002E00B5 /* Models */,
+				50866EEA2EB87D78002E00B5 /* Core */,
+				50F0D0A52F0B1234003D7C4C /* Engines */,
+				50866EEC2EB87D78002E00B5 /* ViewModels */,
+				50866EF82EB87D78002E00B5 /* Views */,
+				50866EF92EB87D78002E00B5 /* AppDelegate.swift */,
+				50866EFA2EB87D78002E00B5 /* Assets.xcassets */,
+				50866EFB2EB87D78002E00B5 /* LauncherHomeView.swift */,
+				50866EFC2EB87D78002E00B5 /* Info.plist */,
+			);
+			path = StarIsland;
+			sourceTree = "<group>";
+		};
+		50C73F252EAF0E1C0039A216 = {
+			isa = PBXGroup;
+			children = (
+				50866EFD2EB87D78002E00B5 /* StarIsland */,
+				50C73F2F2EAF0E1C0039A216 /* Products */,
+				505552132ED6FF2E001689EF /* Images */,
+				50843DB22ED6A91A00FBA940 /* LICENSE */,
+				50843DB32ED6A91A00FBA940 /* README.md */,
+			);
+			sourceTree = "<group>";
+		};
+		50C73F2F2EAF0E1C0039A216 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				50C73F2E2EAF0E1C0039A216 /* 星星岛.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		50C9105F2ECAB4BB007CADEB /* Folder */ = {
+			isa = PBXGroup;
+			children = (
+				50C9105B2EC8B027007CADEB /* AppFolderThumbnailView.swift */,
+				505B66562ECB351A0031133B /* FolderGridContent.swift */,
+			);
+			path = Folder;
+			sourceTree = "<group>";
+		};
+		50D6568C2ECAB56D00D2691C /* App */ = {
+			isa = PBXGroup;
+			children = (
+				50866F132EB8ECE8002E00B5 /* AppView.swift */,
+				50ADCF212EC719EA00865A6C /* AppPageContentView.swift */,
+				50ADCF1F2EC719D400865A6C /* AppGridContent.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		50F0D0A52F0B1234003D7C4C /* Engines */ = {
+			isa = PBXGroup;
+			children = (
+				505B665A2ECC1E900031133B /* DraggingEngine.swift */,
+			);
+			path = Engines;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		50C73F2D2EAF0E1C0039A216 /* 星星岛 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 50C73F392EAF0E1D0039A216 /* Build configuration list for PBXNativeTarget "星星岛" */;
+			buildPhases = (
+				50C73F2A2EAF0E1C0039A216 /* Sources */,
+				50C73F2B2EAF0E1C0039A216 /* Frameworks */,
+				50C73F2C2EAF0E1C0039A216 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "星星岛";
+			packageProductDependencies = (
+			);
+			productName = StarIsland;
+			productReference = 50C73F2E2EAF0E1C0039A216 /* 星星岛.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		50C73F262EAF0E1C0039A216 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					50C73F2D2EAF0E1C0039A216 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+				};
+			};
+			buildConfigurationList = 50C73F292EAF0E1C0039A216 /* Build configuration list for PBXProject "StarIsland" */;
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				"zh-Hans",
+				Base,
+			);
+			mainGroup = 50C73F252EAF0E1C0039A216;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 50C73F2F2EAF0E1C0039A216 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				50C73F2D2EAF0E1C0039A216 /* 星星岛 */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		50C73F2C2EAF0E1C0039A216 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				505552162ED701A7001689EF /* 主界面.jpg in Resources */,
+				505552172ED701A7001689EF /* 打开文件夹.jpg in Resources */,
+				50866EFE2EB87D78002E00B5 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		50C73F2A2EAF0E1C0039A216 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				50ADCF1C2EC7191700865A6C /* IconStatus.swift in Sources */,
+				50843DB02ED6A20B00FBA940 /* Logger.swift in Sources */,
+				50843DB12ED6A20B00FBA940 /* Constants.swift in Sources */,
+				505552102ED6FA89001689EF /* TabButton.swift in Sources */,
+				505552122ED6FAC1001689EF /* TabSelector.swift in Sources */,
+				50866EE32EB861BD002E00B5 /* StarIslandApp.swift in Sources */,
+				505B665B2ECC1E900031133B /* DraggingEngine.swift in Sources */,
+				50C9105E2EC94ECD007CADEB /* ItemBackground.swift in Sources */,
+				501CAD5B2ED01E4A00D213C2 /* FrequentlyUsedAppsViewModel.swift in Sources */,
+				501CAD592ED01E3B00D213C2 /* FrequentlyUsedAppsView.swift in Sources */,
+				50866F002EB87D78002E00B5 /* AppInfo.swift in Sources */,
+				50866F012EB87D78002E00B5 /* AppScanner.swift in Sources */,
+				50866F022EB87D78002E00B5 /* IconCache.swift in Sources */,
+				50866F032EB87D78002E00B5 /* LaunchpadViewModel.swift in Sources */,
+				50ADCF202EC719D400865A6C /* AppGridContent.swift in Sources */,
+				50866F042EB87D78002E00B5 /* AboutView.swift in Sources */,
+				501CAD5F2ED01E6700D213C2 /* AppUsageTracker.swift in Sources */,
+				505B665F2ECC794E0031133B /* IndicatorView.swift in Sources */,
+				50481BEF2EC578F9006CB113 /* GridDebugView.swift in Sources */,
+				50866F142EB8ECE8002E00B5 /* AppView.swift in Sources */,
+				5055520E2ED6F813001689EF /* SearchBar.swift in Sources */,
+				50866F0A2EB87D78002E00B5 /* ContentView.swift in Sources */,
+				50481BEB2EC56B36006CB113 /* GridLocationManager.swift in Sources */,
+				505B665D2ECC619F0031133B /* PagesInfo.swift in Sources */,
+				505B66572ECB351A0031133B /* FolderGridContent.swift in Sources */,
+				50165C5D2ED70B78000AAAB8 /* LaunchpadView.swift in Sources */,
+				501CAD632ED03CFD00D213C2 /* AppIconButtonStyle.swift in Sources */,
+				501CAD5D2ED01E5A00D213C2 /* AppUsageStats.swift in Sources */,
+				50C9105C2EC8B027007CADEB /* AppFolderThumbnailView.swift in Sources */,
+				50ADCF222EC719EA00865A6C /* AppPageContentView.swift in Sources */,
+				50866F0F2EB87D78002E00B5 /* AppDelegate.swift in Sources */,
+				50866F102EB87D78002E00B5 /* LauncherHomeView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		50C73F372EAF0E1D0039A216 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 3RF98S68VY;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		50C73F382EAF0E1D0039A216 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 3RF98S68VY;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		50C73F3A2EAF0E1D0039A216 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = 3RF98S68VY;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = StarIsland/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "星星岛";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSAppleEventsUsageDescription = "需要权限来监听全局快捷键以唤起应用中心";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 StarIsland. 一款优雅的应用管理工具。";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tincom.StarIsland;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		50C73F3B2EAF0E1D0039A216 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = 3RF98S68VY;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = StarIsland/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "星星岛";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSAppleEventsUsageDescription = "需要权限来监听全局快捷键以唤起应用中心";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 StarIsland. 一款优雅的应用管理工具。";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tincom.StarIsland;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		50C73F292EAF0E1C0039A216 /* Build configuration list for PBXProject "StarIsland" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				50C73F372EAF0E1D0039A216 /* Debug */,
+				50C73F382EAF0E1D0039A216 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		50C73F392EAF0E1D0039A216 /* Build configuration list for PBXNativeTarget "星星岛" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				50C73F3A2EAF0E1D0039A216 /* Debug */,
+				50C73F3B2EAF0E1D0039A216 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 50C73F262EAF0E1C0039A216 /* Project object */;
+}
